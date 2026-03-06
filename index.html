@@ -1,1 +1,98 @@
-田川　凜
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介ページ</title>
+    <style>
+        /* 全体のデザイン設定 */
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        /* カード形式のレイアウト */
+        .profile-card {
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+        }
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        .job-title {
+            color: #7f8c8d;
+            font-size: 1.1em;
+            margin-bottom: 25px;
+        }
+        .intro-text {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+        /* リストのスタイル */
+        ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+        li {
+            margin-bottom: 10px;
+            padding-left: 1.5em;
+            position: relative;
+        }
+        li::before {
+            content: "・";
+            position: absolute;
+            left: 0;
+            color: #3498db;
+            font-weight: bold;
+        }
+        /* リンクボタンのスタイル */
+        .contact-btn {
+            display: inline-block;
+            background: #3498db;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: background 0.3s;
+            margin-top: 10px;
+        }
+        .contact-btn:hover {
+            background: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <h1>田川　凜</h1>
+        <p class="job-title">学生 / </p>
+        
+        <div class="intro-text">
+            <p>はじめまして！よろしくお願いします。</p>
+        </div>
+
+        <ul>
+            <li><strong>出身:</strong> 日本</li>
+            <li><strong>趣味:</strong> 読書、アニメやYoutube鑑賞、お絵かき</li>
+            <li><strong>スキル:</strong> </li>
+        </ul>
+
+        <a href="mailto:example@email.com" class="contact-btn">お問い合わせはこちら</a>
+    </div>
+
+</body>
+</html>
